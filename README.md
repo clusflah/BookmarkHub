@@ -95,3 +95,33 @@ Project Link: [https://github.com/dudor/BookmarkHub](https://github.com/dudor/Bo
 
 
 
+
+## Enhanced fork (feat/pro-features)
+
+Adds the commercial version's main features on top of the open-source
+codebase, fully local with no subscription:
+
+- **Auto sync**: interval sync plus debounced sync after bookmark changes
+- **Multi-backend**: GitHub Gist, GitHub repo, Gitee repo, GitLab repo,
+  WebDAV (Synology/Nextcloud), S3-compatible storage (AWS S3 / R2 / MinIO)
+- **End-to-end encryption**: AES-GCM-256 + PBKDF2; only ciphertext is uploaded
+- **Three-way merge** against the last synced snapshot: deletions propagate,
+  renames do not duplicate, edits beat deletes; first sync is a union merge
+- **Delete protection**: aborts when one operation would remove more than a
+  configurable percentage (default 30%), with a force option in the popup
+- **Backups & history**: local snapshots before every rewrite (up to 10,
+  restorable) and a sync history in the options page
+- **Import/export** as JSON, and commit messages with time + bookmark count
+
+Not implemented: Google Drive / OneDrive backends (need OAuth app
+registration), mobile app, bookmark sharing.
+
+### Build locally
+
+```bash
+pnpm install
+pnpm test
+pnpm build          # Chrome/Edge: .output/chrome-mv3
+pnpm build:firefox  # Firefox: .output/firefox-mv2
+pnpm zip
+```

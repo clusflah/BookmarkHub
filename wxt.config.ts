@@ -9,8 +9,14 @@ export default defineConfig({
     name: "__MSG_extensionName__",
     description: "__MSG_extensionDescription__",
     default_locale: 'en',
-    permissions: ['storage', 'bookmarks', 'notifications'],
-    host_permissions: ["https://*.github.com/", "https://*.githubusercontent.com/"],
+    permissions: ['storage', 'bookmarks', 'notifications', 'alarms'],
+    host_permissions: [
+      "https://*.github.com/",
+      "https://*.githubusercontent.com/",
+      "https://gitee.com/",
+    ],
+    // WebDAV / S3 / self-hosted GitLab origins are requested at runtime
+    // from the options page, only for the server the user configured.
     optional_host_permissions: [
       "*://*/*",
     ]

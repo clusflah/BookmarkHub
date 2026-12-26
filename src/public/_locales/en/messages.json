@@ -86,5 +86,129 @@
     "removeAllBookmarksDesc": {
         "message": "Remove All Bookmarks, Please backup first",
         "description": ""
+    },
+    "backendType": {
+        "message": "Sync Backend",
+        "description": ""
+    },
+    "backendGithub": {
+        "message": "GitHub Repository",
+        "description": ""
+    },
+    "backendGitee": {
+        "message": "Gitee Repository",
+        "description": ""
+    },
+    "backendGitlab": {
+        "message": "GitLab Repository",
+        "description": ""
+    },
+    "repoOwner": {
+        "message": "Repository Owner",
+        "description": ""
+    },
+    "repoName": {
+        "message": "Repository Name",
+        "description": ""
+    },
+    "repoBranch": {
+        "message": "Branch",
+        "description": ""
+    },
+    "repoPath": {
+        "message": "File Path",
+        "description": ""
+    },
+    "giteeHint": {
+        "message": "Owner/repo/branch/path are shared with the GitHub repository fields above",
+        "description": ""
+    },
+    "gitlabProject": {
+        "message": "Project (id or group/project)",
+        "description": ""
+    },
+    "username": {
+        "message": "Username",
+        "description": ""
+    },
+    "password": {
+        "message": "Password",
+        "description": ""
+    },
+    "syncBehaviour": {
+        "message": "Sync Behaviour",
+        "description": ""
+    },
+    "autoSync": {
+        "message": "Auto Sync",
+        "description": ""
+    },
+    "autoSyncInterval": {
+        "message": "Auto Sync Interval (minutes)",
+        "description": ""
+    },
+    "syncOnChange": {
+        "message": "Sync After Bookmark Changes",
+        "description": ""
+    },
+    "deleteThreshold": {
+        "message": "Delete Protection Threshold (%, 0=off)",
+        "description": ""
+    },
+    "encryption": {
+        "message": "End-to-End Encryption",
+        "description": ""
+    },
+    "encryptEnabled": {
+        "message": "Enable Encryption (AES-GCM)",
+        "description": ""
+    },
+    "encryptPassword": {
+        "message": "Encryption Password",
+        "description": ""
+    },
+    "encryptHint": {
+        "message": "All devices must use the same password; a forgotten password cannot decrypt remote data",
+        "description": ""
+    },
+    "testConnection": {
+        "message": "Test Connection",
+        "description": ""
+    },
+    "exportBookmarks": {
+        "message": "Export",
+        "description": ""
+    },
+    "importBookmarks": {
+        "message": "Import",
+        "description": ""
+    },
+    "importConfirm": {
+        "message": "Import will replace all local bookmarks (a backup is saved first). Continue?",
+        "description": ""
+    },
+    "localBackups": {
+        "message": "Local Backups",
+        "description": ""
+    },
+    "bookmarksUnit": {
+        "message": "bookmarks",
+        "description": ""
+    },
+    "restore": {
+        "message": "Restore",
+        "description": ""
+    },
+    "restoreConfirm": {
+        "message": "Restore this backup? Current bookmarks will be backed up first.",
+        "description": ""
+    },
+    "syncHistory": {
+        "message": "Sync History",
+        "description": ""
+    },
+    "lastSync": {
+        "message": "Last Sync",
+        "description": ""
     }
 }
